@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apache Plumbing - Northampton's Trusted Plumbers</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f8f9fa;
+    }
+
+    header {
+      background: linear-gradient(135deg, #003366 0%, #004080 100%);
+      color: white;
+      padding: 1.5rem 5%;
+      position: relative;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo-text {
+      font-size: 2.8rem;
+      font-weight: 900;
+      letter-spacing: -1px;
+      text-transform: uppercase;
+    }
+
+    .logo-text span {
+      color: #ff9900;
+      font-weight: 700;
+    }
+
+    .tagline {
+      font-size: 1.1rem;
+      font-weight: 400;
+      opacity: 0.9;
+      margin-top: 4px;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #003366;
+      margin-bottom: 2rem;
+      font-size: 2.5rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+      margin: 40px 0;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+
+    .service-title {
+      font-size: 1.4rem;
+      color: #003366;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .service-subtitle {
+      color: #555;
+      font-size: 1rem;
+      margin-bottom: 18px;
+    }
+
+    .price {
+      font-size: 2.2rem;
+      font-weight: bold;
+      color: #e67e22;
+      margin: 15px 0;
+    }
+
+    .cta-section {
+      text-align: center;
+      margin: 60px 0 40px;
+      padding: 40px 20px;
+      background: #003366;
+      color: white;
+      border-radius: 16px;
+    }
+
+    .cta-section h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .phone-btn {
+      display: inline-block;
+      background: #ff9900;
+      color: white;
+      font-size: 1.4rem;
+      font-weight: bold;
+      padding: 18px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 15px rgba(255,153,0,0.4);
+    }
+
+    .phone-btn:hover {
+      background: #e68a00;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(255,153,0,0.5);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #003366;
+      color: white;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      .logo-text { font-size: 2.2rem; }
+      h1 { font-size: 2rem; }
+      .cta-section h2 { font-size: 1.8rem; }
+      .phone-btn { font-size: 1.2rem; padding: 15px 30px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-container">
+      <div>
+        <div class="logo-text">Apache<span>Plumbing</span></div>
+        <div class="tagline">Northampton's Fully Qualified & Gas Safe Plumbers</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1>Professional Plumbing Services in Northampton</h1>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-title">Plumbing Pipe Repair</div>
+        <div class="service-subtitle">Leak detection & pipe repair</div>
+        <div class="price">£130</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-title">Shower Installation</div>
+        <div class="service-subtitle">Full shower fitting & tiling</div>
+        <div class="price">£300</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-title">Tap Installation</div>
+        <div class="service-subtitle">Kitchen & bathroom taps</div>
+        <div class="price">£150</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-title">Tap Repair</div>
+        <div class="service-subtitle">Full tap repair & reseal</div>
+        <div class="price">£80</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-title">Toilet Installation</div>
+        <div class="service-subtitle">Full toilet fitting & connection</div>
+        <div class="price">£250</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-title">Toilet Repair</div>
+        <div class="service-subtitle">Running toilet & flush repair</div>
+        <div class="price">£120</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-title">Water Heater Installation</div>
+        <div class="service-subtitle">Electric & unvented systems</div>
+        <div class="price">£1,350</div>
+      </div>
+
+    </div>
+
+    <div class="cta-section">
+      <h2>Get Your Free Quote Today!</h2>
+      <p style="font-size:1.2rem; margin-bottom:2rem;">Fast, reliable service from local Northampton experts</p>
+      <a href="tel:07398933385" class="phone-btn">
+        Call Now: 07398 933 385
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>Apache Plumbing • Fully Qualified & Gas Safe Registered • Northampton</p>
+    <p>Call: 07398 933 385</p>
+  </footer>
+
+</body>
+</html>
